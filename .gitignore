@@ -1,0 +1,33 @@
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Target directories
+target/
+build/
+out/
+bin/
+
+# Dependencies
+node_modules/
+vendor/
+
+# Logs
+logs/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Archivos compilados
+*.class
+*.jar
+*.war
+*.ear
+
+# Archivos de configuración local
+*.properties
+*.env
